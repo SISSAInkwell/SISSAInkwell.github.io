@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Samarkand
-author: Mohamed Aliouane
+author: Mohamed Aliouane (Moha)
 tags: [Review]
 date: 2026-07-31 00:00:01 +0200
 category: 1
